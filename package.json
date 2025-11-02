@@ -1,0 +1,27 @@
+{
+  "name": "ibon-album",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "download": "tsx src/download.ts",
+    "atlas": "tsx src/atlas.ts",
+    "clean": "node -e \"const fs = require('fs').promises; const path = require('path'); Promise.all(['./downloads', './atlas', './debug'].map(dir => fs.rm(dir, { recursive: true, force: true }).catch(() => {}))).then(() => console.log('Cleaned downloads, atlas, and debug directories'))\""
+  },
+  "keywords": [],
+  "author": "rhenium",
+  "license": "MIT",
+  "description": "",
+  "volta": {
+    "node": "24.10.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "sharp": "^0.33.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^20.11.30",
+    "tsx": "^4.7.1"
+  }
+}

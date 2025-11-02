@@ -1,0 +1,12 @@
+node_modules
+dist
+.env.compose
+.env
+/volumes
+*.tsbuildinfo
+private
+.idea
+.vscode
+/downloads
+/debug
+/atlas
